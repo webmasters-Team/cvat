@@ -1,4 +1,5 @@
-# 🦷 Dentalvesre CVET Project
+# 🦷 Dentalvesre CVAT Project
+
 
 ToothMate is a mobile dental care application focused on enhancing patient engagement and oral health education. This monorepo includes both:
 
